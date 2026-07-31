@@ -1,0 +1,12 @@
+# Replace or extend owners in generated repositories.
+* @mleem97
+
+# Sensitive repository policy and automation.
+.github/ @mleem97
+.agents/ @mleem97
+.template/ @mleem97
+SECURITY.md @mleem97
+GOVERNANCE.md @mleem97
+LICENSE @mleem97
+NOTICE @mleem97
+scripts/validate-template.sh @mleem97
