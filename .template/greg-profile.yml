@@ -1,0 +1,34 @@
+schema-version: 1
+profile: greg
+badge-style: for-the-badge
+
+identity:
+  author:
+    name: mleem97
+    url: https://github.com/mleem97
+  team:
+    name: teamGregModding
+    url: https://github.com/teamGregModding
+
+links:
+  community: https://discord.gg/greg
+  framework: https://gregframework.eu
+  mods: https://datacentermods.com
+
+required-readme-elements:
+  - project-purpose
+  - discord-badge
+  - gregframework-badge
+  - license-badge
+  - version-badge
+  - technology-badges
+  - workflow-status
+  - compatibility
+  - authors
+  - contributors
+  - security
+  - support
+  - funding
+  - license
+
+footer: "gregFramework — powered by the community."

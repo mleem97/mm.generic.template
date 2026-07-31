@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/mleem97/mm.generic.template/security/policy
+    about: Report suspected vulnerabilities privately according to SECURITY.md.
+  - name: gregFramework community support
+    url: https://discord.gg/greg
+    about: Ask non-sensitive ecosystem questions in the community.

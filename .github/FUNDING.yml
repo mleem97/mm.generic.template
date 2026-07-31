@@ -1,0 +1,11 @@
+# Verify every destination before publishing a generated repository.
+github:
+  - mleem97
+
+# Optional examples:
+# open_collective: project-name
+# ko_fi: account-name
+# patreon: account-name
+# thanks_dev: github-user-or-org
+# custom:
+#   - https://example.org/sponsor

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If this template materially supports your work, cite the repository and update this file for your generated project."
+title: "mm.generic.template"
+type: software
+authors:
+  - name: "mleem97"
+    website: "https://github.com/mleem97"
+version: "1.0.0"
+date-released: "2026-07-31"
+repository-code: "https://github.com/mleem97/mm.generic.template"
+url: "https://github.com/mleem97/mm.generic.template"
+license: "Apache-2.0"
+keywords:
+  - open-source
+  - repository-template
+  - community-health
+  - security
+  - ai-agents

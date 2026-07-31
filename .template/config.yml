@@ -1,0 +1,30 @@
+schema-version: 1
+template-version: 1.0.0
+reviewed-at: "2026-07-31"
+default-profile: generic
+documentation-language: en
+license: Apache-2.0
+default-branch: main
+
+profiles:
+  - generic
+  - greg
+
+placeholder-pattern: '\{\{[A-Z0-9_]+\}\}'
+
+required-role-documentation:
+  - users
+  - contributors
+  - maintainers
+  - security-reporters
+  - sponsors
+  - ai-agents
+
+required-validation:
+  command: ./scripts/validate-template.sh
+
+policies:
+  public-security-issues: false
+  language-specific-ci-in-baseline: false
+  third-party-actions-require-full-sha: true
+  planned-features-must-be-separated: true
