@@ -38,3 +38,7 @@ jobs:
       - name: Run template validator
         shell: bash
         run: ./scripts/validate-template.sh
+
+      - name: Test credential scan outcomes
+        shell: bash
+        run: bash scripts/tests/validate-template-credential-scan.sh

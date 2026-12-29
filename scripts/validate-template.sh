@@ -62,10 +62,15 @@ done
 if grep -RIn \
   --exclude-dir=.git \
   --exclude='validate-template.sh' \
-  -E '(BEGIN (RSA|OPENSSH|EC) PRIVATE KEY|gh[pousr]_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16})' .; then
+  -E '(BEGIN (RSA|OPENSSH|EC) PRIVATE KEY|gh[pousr]_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16})' . >/dev/null; then
   fail "possible credential material found"
 else
-  pass "no obvious credential patterns found"
+  scan_status=$?
+  if (( scan_status == 1 )); then
+    pass "no obvious credential patterns found"
+  else
+    fail "credential scan failed (grep exit $scan_status)"
+  fi
 fi
 
 if [[ -f .github/workflows/template-quality.yml ]]; then
